@@ -4,6 +4,7 @@ using namespace std;
 
 
 linenode::linenode(){
+    
         next=prev=NULL;
         head=tail=NULL;
         cursor=cursortail=NULL;

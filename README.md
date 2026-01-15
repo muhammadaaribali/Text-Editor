@@ -82,4 +82,8 @@ Represents the entire text document.
 2. Compile the code using a C++ compiler:
 
 ```bash
-g++ -o text_editor text_editor.cpp
+
+g++ main.cpp node.cpp linenode.cpp document.cpp -o texteditor
+
+./texteditor
+
